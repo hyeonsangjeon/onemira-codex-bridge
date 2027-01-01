@@ -1,0 +1,9 @@
+# Share code and documentation only. Never stage output or machine state by default.
+*
+!/.gitignore
+!/README.md
+!/config.example.json
+!/automation/
+!/automation/*.py
+!/docs/
+!/docs/*.md

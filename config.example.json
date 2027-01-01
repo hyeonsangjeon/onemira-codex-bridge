@@ -1,0 +1,19 @@
+{
+  "workspace": "~/OneMiraNotes",
+  "thread_id": "REPLACE_WITH_LOCAL_CODEX_THREAD_ID",
+  "summary_language": "English",
+  "stt": "azure",
+  "azure": {
+    "subscription": "REPLACE_WITH_SUBSCRIPTION_ID",
+    "tenant": "REPLACE_WITH_TENANT_ID",
+    "host": "YOUR-RESOURCE.openai.azure.com",
+    "deployment": "gpt-transcribe"
+  },
+  "paths": {
+    "codex": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex",
+    "mira": "~/.local/bin/mira",
+    "az": "/opt/homebrew/bin/az",
+    "whisper_cli": "/opt/homebrew/bin/whisper-cli",
+    "whisper_model": "~/Library/Caches/mira-context/transcription/openai-whisper-large-v3-turbo-q8_0/ggml-large-v3-turbo-q8_0.bin"
+  }
+}
